@@ -1,0 +1,17 @@
+{
+  "name": "weather_daily",
+  "version": "0.1.0",
+  "description": "每天定时发送多个城市的天气预报到指定群聊",
+  "author": "MoFox Team",
+  "dependencies": {
+    "plugins": [],
+    "components": []
+  },
+  "include": [],
+  "entry_point": "plugin.py",
+  "min_core_version": "1.0.0",
+  "python_dependencies": [
+    "httpx>=0.28.0"
+  ],
+  "dependencies_required": true
+}

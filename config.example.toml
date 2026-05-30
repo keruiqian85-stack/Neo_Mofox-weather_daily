@@ -1,0 +1,49 @@
+# 天气 API 配置。
+[weather]
+# 和风天气 API Key（注册地址：https://dev.qweather.com/）
+api_key = "YOUR_QWEATHER_API_KEY"
+
+# API 环境：de（大陆，推荐）或 hk（台湾/香港）
+api_env = "de"
+
+# 和风天气专属 API Host（控制台-设置中查看，例如 abc123.qweatherapi.com）
+api_host = "YOUR_DEDICATED_HOST.qweatherapi.com"
+
+# 要发送天气预报的城市 GeoID 列表（和风城市编码）
+cities = ["101230701", "101281601", "101020100"]
+
+# 调度配置。
+[scheduler]
+# 每天发送天气预报的小时（0-23）
+send_hour = 16
+
+# 每天发送天气预报的分钟（0-59）
+send_minute = 0
+
+# 如果同名调度任务已存在，是否强制覆盖
+force_overwrite = true
+
+# 附加天气情报配置。
+[extras]
+# 是否附加各城市正在生效的天气预警
+enable_warnings = true
+
+# 是否附加活跃热带气旋情报（该接口通常会产生额外计费）
+enable_tropical_cyclone = false
+
+# 热带气旋流域，当前和风天气主要支持 NP（西北太平洋）
+tropical_basin = "NP"
+
+# 每个城市最多展示的预警数量
+max_warnings_per_city = 2
+
+# 最多展示的活跃热带气旋数量
+max_storms = 3
+
+# 消息投递配置。
+[delivery]
+# 目标群聊 QQ 群号（公开发布时不要写入私人群号）
+target_chat_id = "YOUR_QQ_GROUP_ID"
+
+# 消息发送的平台名称
+platform = "qq"
